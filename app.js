@@ -182,6 +182,8 @@ const fallback = [
   "朗读、联系、想象、概括",
   "这篇课文围绕什么中心意思展开？",
 ];
+const officialTextbookUrl =
+  "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=2e3dc199-9c42-486b-bbee-7731bd0ee227&catalogType=tchMaterial&subCatalog=tchMaterial";
 let state = {
   unit: 0,
   view: "home",
@@ -252,7 +254,7 @@ function renderLearn() {
 }
 function tabBody(d, x) {
   if (state.tab === "read")
-    return `<h2>先这样读</h2><p>① 先默读一遍，在不懂处做记号。② 再朗读，注意停顿和语气。③ 用一句自己的话说说：<b>这篇课文主要写了什么？</b></p><p class="metadata">提示：课件只提供导学；请结合你手中的正版教材阅读全文。</p>`;
+    return `<h2>先这样读</h2><p>① 先默读一遍，在不懂处做记号。② 再朗读，注意停顿和语气。③ 用一句自己的话说说：<b>这篇课文主要写了什么？</b></p><a class="official-link" href="${officialTextbookUrl}" target="_blank" rel="noopener noreferrer">↗ 在国家智慧教育平台阅读全文</a><p class="metadata">阅读入口将打开国家智慧教育平台的统编语文六年级上册电子教材；完成阅读后回到这里继续导学。</p>`;
   if (state.tab === "words")
     return `<h2>词语积累</h2><p>读准字音，选择其中两个词语说一句完整的话。</p><div class="words">${d[2]
       .split("、")

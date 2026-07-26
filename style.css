@@ -382,6 +382,20 @@ main {
     serif;
   margin: 0 0 12px;
 }
+.official-link {
+  display: inline-flex;
+  align-items: center;
+  margin: 12px 0 4px;
+  padding: 10px 14px;
+  border: 1px solid #9eb393;
+  border-radius: 10px;
+  background: var(--sage);
+  color: #34572a;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.16s ease-out, background 0.16s ease-out;
+}
+.official-link:hover { background: #dce8d3; transform: translateY(-1px); }
 .words {
   display: flex;
   flex-wrap: wrap;
