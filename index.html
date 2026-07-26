@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="人教版统编语文六年级上册自学互动课件" />
+    <title>语文小站 · 六上</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" data-action="home" aria-label="返回学习地图">
+          <span>LEO</span>语文小站 · 六上
+        </button>
+        <div class="week-progress" aria-label="本周进度">
+          <span>本周学习</span><strong id="weekText">0 / 4</strong
+          ><i><b id="ring"></b></i>
+        </div>
+      </header>
+      <main>
+        <aside class="sidebar" aria-label="单元目录">
+          <h2>单元目录</h2>
+          <div id="unitList"></div>
+        </aside>
+        <section class="content" id="app" aria-live="polite"></section>
+      </main>
+      <nav class="bottom-nav" aria-label="主导航">
+        <button class="active" data-action="home">▰ 学习地图</button>
+        <button data-action="today">◷ 今日任务</button>
+        <button data-action="progress">◎ 我的进度</button>
+      </nav>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
